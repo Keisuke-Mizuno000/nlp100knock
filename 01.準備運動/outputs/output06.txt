@@ -1,0 +1,9 @@
+X = {'di', 'ar', 'pa', 'is', 'ra', 'ad', 'ap', 'se'}
+Y = {'ar', 'ph', 'ag', 'pa', 'gr', 'ra', 'ap'}
+
+
+和集合 = {'di', 'ar', 'ph', 'ag', 'pa', 'gr', 'is', 'ra', 'ad', 'ap', 'se'}
+積集合 = {'ra', 'ar', 'pa', 'ap'}
+差集合 = {'di', 'is', 'ad', 'se'}
+'se'はXに含まれるか: True
+'se'はYに含まれるか: False
