@@ -1,0 +1,6 @@
+作成したプログラムの出力
+ファイルの分割が完了しました。
+作成されたファイル：output_15_pyrhon_00.txt ~ output_15_python_09.txt
+
+UNIXコマンドの出力
+作成されたファイル：output_15_unix_00.txt ~ output_15_unix_09.txt
