@@ -1,6 +1,8 @@
 import re
 
-uk_text = open("uk_text.txt").read()
+with open("uk_text.txt", encoding="utf-8") as f:
+    uk_text = f.read()
+
 lines = uk_text.split("\n")
 
 category_lines = []
