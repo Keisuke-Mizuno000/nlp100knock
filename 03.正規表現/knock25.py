@@ -1,6 +1,7 @@
 import re
 
-uk_text = open("uk_text.txt").read()
+with open("uk_text.txt", encoding="utf-8") as f:
+    uk_text = f.read()
 
 template_pattern = r"^\{\{基礎情報[^\n]*\n(.*?)^\}\}$"
 match = re.search(template_pattern, uk_text, re.MULTILINE | re.DOTALL)
