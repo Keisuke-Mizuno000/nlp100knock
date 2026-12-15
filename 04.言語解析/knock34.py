@@ -1,0 +1,33 @@
+!pip install -U ginza ja_ginza
+
+# 1つ目
+
+import spacy
+import ginza
+
+text = """
+メロスは激怒した。
+必ず、かの邪智暴虐の王を除かなければならぬと決意した。
+メロスには政治がわからぬ。
+メロスは、村の牧人である。
+笛を吹き、羊と遊んで暮して来た。
+けれども邪悪に対しては、人一倍に敏感であった。
+"""
+nlp = spacy.load("ja_ginza")
+doc = nlp(text)
+
+for token in doc:
+    if token.text == "メロス" and token.dep_ == "nsubj":
+        predicate = ginza.bunsetu_span(token.head)
+        print(predicate.text)
+
+# 2つ目
+
+import spacy
+
+nlp = spacy.load("ja_ginza")
+doc = nlp(text)
+
+for token in doc:
+    if token.text == "メロス" and token.dep_ == "nsubj":
+        print(token.head.text)
